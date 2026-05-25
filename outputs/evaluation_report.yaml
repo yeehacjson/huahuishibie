@@ -1,0 +1,89 @@
+evaluation_report:
+  title: 花卉识别模型评估报告
+  timestamp: '2026-05-25 13:12:59'
+  model_info:
+    path: models/flower_model.pth
+    train_epoch: 67
+    validation_accuracy: 97.84946236559139
+    architecture: EfficientNet-B0
+  dataset_info:
+    path: C:/Users/23113/Desktop/huahua/flower_dataset
+    test_samples: 364
+    num_classes: 5
+    classes: &id001
+    - daisy
+    - dandelion
+    - roses
+    - sunflowers
+    - tulips
+  overall_metrics:
+    test_accuracy: 95.88%
+    f1_score_macro: 95.74%
+    correct_predictions: 349
+    total_predictions: 364
+    error_rate: 4.12%
+  per_class_performance:
+  - class: daisy
+    precision: 95.38%
+    recall: 98.41%
+    f1_score: 96.88%
+    accuracy: 98.41%
+    support: 63
+  - class: dandelion
+    precision: 100.00%
+    recall: 100.00%
+    f1_score: 100.00%
+    accuracy: 100.00%
+    support: 89
+  - class: roses
+    precision: 95.08%
+    recall: 90.62%
+    f1_score: 92.80%
+    accuracy: 90.62%
+    support: 64
+  - class: sunflowers
+    precision: 100.00%
+    recall: 94.20%
+    f1_score: 97.01%
+    accuracy: 94.20%
+    support: 69
+  - class: tulips
+    precision: 89.29%
+    recall: 94.94%
+    f1_score: 92.02%
+    accuracy: 94.94%
+    support: 79
+  confidence_analysis:
+    avg_confidence_correct: 92.53%
+    avg_confidence_wrong: 67.32%
+    confidence_gap: 25.21%
+    correct_samples: 349
+    wrong_samples: 15
+  confusion_matrix:
+    matrix:
+    - - 62
+      - 0
+      - 0
+      - 0
+      - 1
+    - - 0
+      - 89
+      - 0
+      - 0
+      - 0
+    - - 1
+      - 0
+      - 58
+      - 0
+      - 5
+    - - 1
+      - 0
+      - 0
+      - 65
+      - 3
+    - - 1
+      - 0
+      - 3
+      - 0
+      - 75
+    labels: *id001

@@ -1,0 +1,109 @@
+{
+  "evaluation_info": {
+    "timestamp": "2026-05-25 13:12:59",
+    "model_path": "models/flower_model.pth",
+    "dataset_path": "C:/Users/23113/Desktop/huahua/flower_dataset",
+    "device": "cuda",
+    "train_epoch": 67,
+    "validation_accuracy": 97.84946236559139
+  },
+  "overall_metrics": {
+    "accuracy": 0.9587912087912088,
+    "accuracy_percent": 95.87912087912088,
+    "f1_macro": 0.9574289305008697,
+    "f1_macro_percent": 95.74289305008698,
+    "total_samples": 364,
+    "correct_predictions": 349,
+    "wrong_predictions": 15
+  },
+  "per_class_metrics": {
+    "daisy": {
+      "precision": 0.9538461538461539,
+      "recall": 0.9841269841269841,
+      "f1-score": 0.96875,
+      "support": 63,
+      "accuracy": 0.9841269841269841
+    },
+    "dandelion": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 89,
+      "accuracy": 1.0
+    },
+    "roses": {
+      "precision": 0.9508196721311475,
+      "recall": 0.90625,
+      "f1-score": 0.928,
+      "support": 64,
+      "accuracy": 0.90625
+    },
+    "sunflowers": {
+      "precision": 1.0,
+      "recall": 0.9420289855072463,
+      "f1-score": 0.9701492537313433,
+      "support": 69,
+      "accuracy": 0.9420289855072463
+    },
+    "tulips": {
+      "precision": 0.8928571428571429,
+      "recall": 0.9493670886075949,
+      "f1-score": 0.9202453987730062,
+      "support": 79,
+      "accuracy": 0.9493670886075949
+    }
+  },
+  "confidence_analysis": {
+    "average_confidence_correct": 0.9253049417689742,
+    "average_confidence_correct_percent": 92.53049417689742,
+    "average_confidence_wrong": 0.6731830259164174,
+    "average_confidence_wrong_percent": 67.31830259164174,
+    "confidence_gap": 0.2521219158525567,
+    "total_correct_samples": 349,
+    "total_wrong_samples": 15
+  },
+  "confusion_matrix": [
+    [
+      62,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      89,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      58,
+      0,
+      5
+    ],
+    [
+      1,
+      0,
+      0,
+      65,
+      3
+    ],
+    [
+      1,
+      0,
+      3,
+      0,
+      75
+    ]
+  ],
+  "classes": [
+    "daisy",
+    "dandelion",
+    "roses",
+    "sunflowers",
+    "tulips"
+  ]
+}
